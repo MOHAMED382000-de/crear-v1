@@ -1,0 +1,51 @@
+.nav-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+
+
+
+}
+
+.links-div{
+    display: flex;
+    gap : 30px
+}
+.links{
+    gap:30px;
+    list-style:none;
+}
+
+
+.activeLink {
+    color: var(--secondary-color) ;
+}
+
+
+.registerBtn {
+    background: transparent;
+    border: none;
+    color: var(--secondary-color);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px; 
+    cursor: pointer;
+    padding:0 0 0 5px ;
+}
+
+
+.signUpBtn{
+    background-color: var(--secondary-color);
+    color: var(--wh-color);
+    border: none;
+    border-radius: 6px;
+    padding: 8px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signUpBtn:hover {
+    opacity: 0.9;
+}
