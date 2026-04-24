@@ -3,6 +3,7 @@ import styles from "./Navbar.module.css"
 
 
 
+
 function Navbar(){
     console.log(styles);
 
@@ -13,7 +14,8 @@ function Navbar(){
                         <div className="nav-logo">
                             <img src={logo} />
                         </div>
-                        <div className={`${styles["links-div"]} `}>
+                     
+                          <div className={`${styles["links-div"]} `}>
                             <ul className={`${styles["links"]} d-flex`}>
                                 <li className={styles.activeLink}>home</li>
                                 <li>finde job</li>
@@ -24,22 +26,13 @@ function Navbar(){
                                 <button className={styles.registerBtn}>Regester</button>
                                 <button className={styles.signUpBtn}>sign up</button>
                             </div>
-                        </div>
+                            
+                         </div>
+                        
                     </div>
 
-
-
-
-
                 </div>
-                
-                
-                
-                
-                
-                
-                
-                
+              
             </nav>
             );
 
